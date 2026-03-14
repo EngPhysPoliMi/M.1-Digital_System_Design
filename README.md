@@ -1,6 +1,6 @@
-# x.y - Template
+# M.1 - Digital System Design
 
-Repository for "Template".
+Repository for "Digital System Design".
 
 
 ## Use instructions
